@@ -87,6 +87,7 @@ public class SecondClass extends FirstClass {
         System.out.println("Вызван SecondClass: " + a);
     }
 }
+```
 
 **FirstClass.java**
 ```java
