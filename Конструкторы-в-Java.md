@@ -7,9 +7,7 @@ https://docs.oracle.com/javase/specs/jls/se7/html/jls-12.html#jls-12.5
 
 1. При вызове конструктора его аргументы передаются в параметры конструктора расположенного в классе.
 ```java
-myObject(12, "test");
- |
-\/
+MyObject(12, "test"); -> public MyObject(int a, String b);
 
 ```
 
