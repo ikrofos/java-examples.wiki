@@ -169,3 +169,10 @@ public class FirstClass {
 # text in gray
 @@ text in purple (and bold)@@
 ```
+
+
+```
+new Foo();
+```
+
+Это создает новый объект, выделяя память и вызывая конструктор.
