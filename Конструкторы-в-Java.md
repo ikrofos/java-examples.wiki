@@ -223,3 +223,47 @@ public class MyConstruct {
 Вызван конструктор SecondClass()
 Вызван метод SecondClass()
 ```
+
+
+
+Вызов иерархии конструкторов с параметрами
+---
+Конструктор по умолчанию не создаётся, а конструктор без параметров не вызывается
+##
+
+**MyConstruct**
+```java
+public class MyConstruct {
+    public static void main(String[] args) {
+        new SecondClass(1);
+    }
+}
+```
+
+**SecondClass**
+```java
+public class SecondClass extends FirstClass {
+    public SecondClass(int a) {
+        super(a);
+        System.out.println("Вызван SecondClass(); a=" + a);
+    }
+}
+```
+
+**SecondClass**
+```java
+public class FirstClass {
+    public FirstClass() {
+        System.out.println("Вызван FirstClass");
+    }
+    public FirstClass(int a) {
+        System.out.println("Вызван FirstClass(): " + a);
+    }
+}
+```
+
+**console**
+```console
+Вызван FirstClass(): 1
+Вызван SecondClass(); a=1
+```
