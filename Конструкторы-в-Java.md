@@ -53,8 +53,8 @@ public class SecondClass extends FirstClass {
     }
 }
 ```
-Вызывается конструктор класса без параметров
 
+**console**
 ```console
 Вызван FirstClass
 Вызван SecondClass
@@ -101,7 +101,6 @@ public class FirstClass {
 }
 ```
 
-```
 **console**
 ```console
 Вызван FirstClass
