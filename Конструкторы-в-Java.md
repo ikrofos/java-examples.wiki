@@ -23,6 +23,10 @@ public class MyConstruct  {
 **SecondClass.java**
 ```java
 public class SecondClass extends FirstClass {
+    // неявно создаётся
+    // public SecondClass(){
+    //     super()
+    // }
 
 }
 ```
@@ -88,6 +92,10 @@ public class FirstClass {
 ```java
 public class SecondClass extends FirstClass {
     public SecondClass(int a) {
+//      неявно создаётся
+//      public SecondClass(){
+//          super()
+//      }
         System.out.println("Вызван SecondClass: " + a);
     }
 }
