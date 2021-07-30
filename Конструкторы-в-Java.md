@@ -143,10 +143,23 @@ public class FirstClass {
         System.out.println("Вызван FirstClass");
     }
     public FirstClass(int a) {
+//      неявно создаётся
+//      public SecondClass(){
+//          super()
+//      }
         System.out.println("Вызван FirstClass: " + a);
     }
 }
 ```
+
+**console**
+```console
+Вызван FirstClass
+Вызван SecondClass: 2
+Вызван SecondClass
+```
+
+
 
 ```diff
 - text in red
