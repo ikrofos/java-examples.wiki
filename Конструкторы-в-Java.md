@@ -62,7 +62,7 @@ public class SecondClass extends FirstClass {
 
 
 
-Вызов конструктора суперкласса без параметров.
+Вызов конструктора суперкласса без параметров
 ---
 Вызывается конструктор суперкласса с параметром, к которому неявно добавляется `super()`. После чего происходит вызов конструктора суперкласса `без параметров`.
 ##
@@ -104,6 +104,48 @@ public class SecondClass extends FirstClass {
 ```console
 Вызван FirstClass
 Вызван SecondClass: 1
+```
+
+
+
+Вызов конструктора текущего класса с параметром
+---
+Вызываем конструктор без параметров класса SecondClass, который вызывает конструктор этого же класса с параметром (используя this(2)). Конструктор с параметром неявно вызывает конструктор суперкласса, а затем выполняется сам. После чего выполняется конструктор без параметров класса SecondClass.
+##
+
+**MyConstruct.java**
+```java
+public class MyConstruct {
+    public static void main(String[] args) {
+        new SecondClass();
+    }
+}
+```
+
+**SecondClass.java**
+```java
+public class SecondClass extends FirstClass {
+    public SecondClass() {
+        this(2);
+        System.out.println("Вызван SecondClass");
+    }
+
+    public SecondClass(int a) {
+        System.out.println("Вызван SecondClass: " + a);
+    }
+}
+```
+
+**FirstClass.java**
+```java
+public class FirstClass {
+    public FirstClass() {
+        System.out.println("Вызван FirstClass");
+    }
+    public FirstClass(int a) {
+        System.out.println("Вызван FirstClass: " + a);
+    }
+}
 ```
 
 ```diff
