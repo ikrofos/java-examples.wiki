@@ -38,11 +38,26 @@ You can use the diff language tag to generate some colored text:
 
 
 Пример:
-
+---
+**MyConstruct.java**
 ```java
 public class MyConstruct  {
     public static void main(String[] args) {
         SecondClass test = new SecondClass();
+    }
+}
+```
+
+```java
+public class SecondClass extends FirstClass {
+
+}
+```
+
+```java
+public class FirstClass {
+    public FirstClass() {
+        System.out.println("FirstClass");
     }
 }
 ```
