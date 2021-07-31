@@ -18,6 +18,7 @@ public class School {
     private List<Student> students;
 }
 ```
+## Пример:
 <p align="center">
   <img src="https://raw.githubusercontent.com/ikrofos/java-examples/main/src/aggregation_example.jpg" width="40%">
 </p>
