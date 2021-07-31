@@ -8,7 +8,7 @@
 - В отношении агрегации _класс-член_ является _частью общего класса_, то есть _объект-член_ является _частью общего объекта_, но _объект-член_ может существовать независимо от _общего объекта_.
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/ikrofos/java-examples/main/src/8e51f17933d9d1acf43d561fadf3a5f7.jpg" width="50%">
+  <img src="https://raw.githubusercontent.com/ikrofos/java-examples/main/src/8e51f17933d9d1acf43d561fadf3a5f7.jpg" width="80%">
 </p>
 
 ```java
@@ -23,14 +23,14 @@ public class School {
 
 Автомобильный двигатель (Engine) является компонентом автомобиля (Car), но автомобильный двигатель может существовать независимо, поэтому автомобиль и двигатель находятся в совокупной взаимосвязи, как показано на рисунке:
 <p align="center">
-  <img src="https://raw.githubusercontent.com/ikrofos/java-examples/main/src/aggragation_example2.png" width="50%">
+  <img src="https://raw.githubusercontent.com/ikrofos/java-examples/main/src/aggragation_example2.png" width="80%">
 </p>
 Когда код реализует отношение агрегации, объект-член обычно внедряется в общий объект как параметр конструктора, метода установки или бизнес-метода.
 
 Пример:
 ---
 <p align="center">
-  <img src="https://raw.githubusercontent.com/ikrofos/java-examples/main/src/aggregation_example.jpg" width="50%">
+  <img src="https://raw.githubusercontent.com/ikrofos/java-examples/main/src/aggregation_example.jpg" width="80%">
 </p>
 
 
@@ -40,7 +40,7 @@ public class School {
 - В отношении композиции класс-член является частью всего класса, и весь класс может управлять жизненным циклом класса-члена, то есть существование класса-члена зависит от всего класса. В UML отношение комбинации представлено прямой линией со сплошным ромбом.
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/ikrofos/java-examples/main/src/198d1957f2c8fc7d1aa928371cb5676e.jpg" width="50%">
+  <img src="https://raw.githubusercontent.com/ikrofos/java-examples/main/src/198d1957f2c8fc7d1aa928371cb5676e.jpg" width="80%">
 </p>
 
 ```java
@@ -52,7 +52,7 @@ public class Window {
 ```
 Композиция также является частным случаем ассоциативных отношений, которые отражают отношения «содержит» Эти отношения сильнее, чем агрегация, также известная как сильная агрегация, он также отражает отношения между целым и частью, но в это время целое и часть неразделимы, и конец всего жизненного цикла означает конец жизненного цикла детали. В UML отношение комбинации представлено прямой линией со сплошным ромбом. Например: человеческая голова (рот), рот - это один из компонентов головы, и если голова исчезла, рот исчез, так что голова и рот находятся в комбинированных отношениях, как показано на рисунке.
 <p align="center">
-  <img src="https://raw.githubusercontent.com/ikrofos/java-examples/main/src/composition_example.png" width="50%">
+  <img src="https://raw.githubusercontent.com/ikrofos/java-examples/main/src/composition_example.png" width="80%">
 </p>
 
 Ассоциация (Association)
@@ -67,7 +67,7 @@ public class Window {
 По умолчанию связь является двунаправленной. Например, покупатель покупает товар и владеет им, напротив, продаваемый товар всегда ассоциируется с покупателем. Следовательно, существует двусторонняя связь между классом Customer и классом Product, как показано на рисунке:
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/ikrofos/java-examples/main/src/assotiation2.jpg" width="50%">
+  <img src="https://raw.githubusercontent.com/ikrofos/java-examples/main/src/assotiation2.jpg" width="80%">
 </p>
 
 ```java
@@ -84,7 +84,7 @@ public class Product {
 Отношения ассоциации классов также могут быть однонаправленными, и однонаправленные ассоциации обозначены сплошной линией со стрелками. Например: Customer (Customer) владеет адресом (Address), затем класс Customer и класс Address имеют одностороннюю связь, как показано на рисунке:
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/ikrofos/java-examples/main/src/assotiation1.jpg" width="50%">
+  <img src="https://raw.githubusercontent.com/ikrofos/java-examples/main/src/assotiation1.jpg" width="80%">
 </p>
 
 ```java
@@ -100,7 +100,7 @@ public class Address {
 В системе может быть несколько типов типов объектов атрибутов, таких как сам класс, это особое отношение ассоциации называется самоассоциацией. Например: члены класса узла (Node) являются объектами типа Node, как показано на рисунке:
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/ikrofos/java-examples/main/src/assotiationthis.jpg" width="20%">
+  <img src="https://raw.githubusercontent.com/ikrofos/java-examples/main/src/assotiationthis.jpg" width="60%">
 </p>
 
 ```java
@@ -125,7 +125,7 @@ m..n | Указывает, что объект другого класса св�
 
 Интерфейс (Form) может иметь ноль или более кнопок (Button), но кнопка может принадлежать только интерфейсу, поэтому объект класса Form может быть связан с нулем или несколькими объектами класса Button, но Объект класса Button может быть связан только с объектом класса Form, как показано
 <p align="center">
-  <img src="https://raw.githubusercontent.com/ikrofos/java-examples/main/src/assitiationmulti.jpg" width="50%">
+  <img src="https://raw.githubusercontent.com/ikrofos/java-examples/main/src/assitiationmulti.jpg" width="80%">
 </p>
 
 [Ассоциация Vs Агрегация Vs Композиция в чем разница?](https://bit.ly/3zTbmep)
