@@ -8,7 +8,7 @@
 - В отношении агрегации _класс-член_ является _частью общего класса_, то есть _объект-член_ является _частью общего объекта_, но _объект-член_ может существовать независимо от _общего объекта_.
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/ikrofos/java-examples/main/src/aggregation6.png" width="60%">
+  <img src="https://raw.githubusercontent.com/ikrofos/java-examples/main/src/aggregation6.png" width="80%">
 </p>
 
 ```java
