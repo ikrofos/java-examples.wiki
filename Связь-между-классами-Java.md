@@ -78,14 +78,14 @@ public class Product {
     private Customer customer;  
 } 
 ```
-<p align="center">
-  <img src="https://raw.githubusercontent.com/ikrofos/java-examples/main/src/assotiation1.jpg" width="50%">
-</p>
-
 
 **Однонаправленная ассоциация**
 
 Отношения ассоциации классов также могут быть однонаправленными, и однонаправленные ассоциации обозначены сплошной линией со стрелками. Например: Customer (Customer) владеет адресом (Address), затем класс Customer и класс Address имеют одностороннюю связь, как показано на рисунке:
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/ikrofos/java-examples/main/src/assotiation1.jpg" width="50%">
+</p>
 
 ```java
 public class Customer {  
@@ -123,7 +123,7 @@ public class Node {
 0..1 | Указывает, что объект другого класса не имеет или имеет только отношения с объектом этого класса
 m..n | Указывает, что объект другого класса связан по меньшей мере с m и максимум с n объектами этого класса (m≤n)
 
-Например: интерфейс (форма) может иметь ноль или более кнопок (кнопка), но кнопка может принадлежать только интерфейсу, поэтому объект класса Form может быть связан с нулем или несколькими объектами класса Button, но Объект класса Button может быть связан только с объектом класса Form, как показано
+Интерфейс (Form) может иметь ноль или более кнопок (Button), но кнопка может принадлежать только интерфейсу, поэтому объект класса Form может быть связан с нулем или несколькими объектами класса Button, но Объект класса Button может быть связан только с объектом класса Form, как показано
 <p align="center">
   <img src="https://raw.githubusercontent.com/ikrofos/java-examples/main/src/assitiationmulti.jpg" width="50%">
 </p>
