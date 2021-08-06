@@ -72,3 +72,6 @@ public class TestLocalDate {
 ```
 
 Если изменить задание даты на ```120-12-03``` в ```LocalDate date = LocalDate.parse("120-12-03");``` то получим исключение
+```console
+Exception in thread "main" java.time.format.DateTimeParseException: Text '120-12-03' could not be parsed at index 0
+```
