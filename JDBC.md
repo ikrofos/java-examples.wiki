@@ -1,5 +1,9 @@
+1. Создаём соединение
+2. Создаём выражение
+3. Выполняем запрос
 
-```
+
+```java
 import java.sql.*;
 
 public class Application {
