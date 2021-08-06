@@ -6,3 +6,5 @@
 <p align="center">
   <img src="https://raw.githubusercontent.com/ikrofos/java-examples/main/src/Overview.png" width="100%">
 </p>
+
+http://www.seostella.com/ru/article/2012/02/05/formatirovanie-daty-v-java.html
