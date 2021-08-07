@@ -48,6 +48,7 @@ net.proselyte.video:maven-video:1.0
 net.proselyte.video:maven-video:1.1
 ```
 
-Фазы жизненного цикла:
+
+Этапы (фазы) жизненного цикла Default (Build):
 - `validate` – проверяет насколько `pom.xml` файл верный.
 - `compile` – комплирует исходный код проекта.
