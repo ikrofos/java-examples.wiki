@@ -41,7 +41,8 @@ POM (Project Object Model) является базовым модулем Maven.
 
 – `artifactId` Это идентификатор самого проекта. Чаще всего – его имя. Например, maven-video. artifactId также помогает найти проект в репозитории.
 
-– `version` Версия проекта. Определяет конкретную версию продукта.
+– `version` Версия проекта. Определяет конкретную версию продукта. [Семантическое Версионирование 2.0.0](https://semver.org/lang/ru/).
+
 Например:
 net.proselyte.video:maven-video:1.0
 net.proselyte.video:maven-video:1.1
