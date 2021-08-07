@@ -47,3 +47,8 @@ POM (Project Object Model) является базовым модулем Maven.
 net.proselyte.video:maven-video:1.0
 net.proselyte.video:maven-video:1.1
 ```
+
+Фазы жизненного цикла:
+`validate` – проверка насколько POM верный 
+
+`compile` – Комплирует исходный код проекта.
