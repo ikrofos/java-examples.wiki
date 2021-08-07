@@ -77,5 +77,7 @@ net.proselyte.video:maven-video:1.1
 В этом случае, сначала будет выполнена фаза `clean`, после этого будет выполнена задача `dependency: copy-dependencies`. После чего будет выполнена фаза `package`.
 
 
-Решение ошибок:
+Решение проблем
+---
 - [dependency not found.](https://ru.stackoverflow.com/questions/867006/maven-dependencies-%D0%BF%D0%BE%D0%B4%D0%BA%D0%BB%D1%8E%D1%87%D0%B8%D1%82%D1%8C-%D0%B7%D0%B0%D0%B2%D0%B8%D1%81%D0%B8%D0%BC%D0%BE%D1%81%D1%82%D0%B8-%D0%B2-web-project)
+- [Перезагрузка проекта после добавления зависимости в pom.xml](https://stackoverflow.com/questions/65277972/intellij-idea-often-doesnt-resolve-maven-dependency)
