@@ -10,6 +10,9 @@
 ---
 - [Введение (java-course.ru)](https://www.youtube.com/watch?v=c2sBG5emv1o)
 - [На русском (https://proselyte.net/)](https://proselyte.net/tutorials/maven/introduction/)
+- [Использование Maven для построения Java проектов. Часть 1](https://www.youtube.com/watch?v=IAbZVA4tK6M)
+- [Использование Maven для построения Java проектов. Часть 2](https://www.youtube.com/watch?v=Grl1GhklwDQ)
+
 
 
 Руководство
