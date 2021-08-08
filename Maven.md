@@ -1,8 +1,19 @@
-- [Введение](https://www.youtube.com/watch?v=c2sBG5emv1o)
+Содержание:
+- Источники
+- Руководство
+- > Репозитории
+- > Зависимости
+- Установка 
+- Решение проблем
 
-- [На русском](https://proselyte.net/tutorials/maven/introduction/)
-https://github.com/ikrofos/java-examples/wiki/Maven#%D0%A3%D1%81%D1%82%D0%B0%D0%BD%D0%BE%D0%B2%D0%BA%D0%B0
+Источники
+---
+- [Введение (java-course.ru)](https://www.youtube.com/watch?v=c2sBG5emv1o)
+- [На русском (https://proselyte.net/)](https://proselyte.net/tutorials/maven/introduction/)
 
+
+Руководство
+---
 Ниже указаны значения по умолчанию для исходного кода проекта и других модулей.
 
 | - | - | - |
@@ -55,8 +66,7 @@ net.proselyte.video:maven-video:1.1
 - `test` - запуск Unit тестов
 - `package` - создание конечного продукта. По умолчанию `JAR` файл 
 
-pom
----
+
 
 Этапы (фазы) жизненного цикла Clean:
 - `pre-clean` - 	выполнять процессы, необходимые до фактической очистки проекта.
@@ -126,3 +136,5 @@ https://stackoverflow.com/a/47121804
 ---
 - [dependency not found.](https://ru.stackoverflow.com/questions/867006/maven-dependencies-%D0%BF%D0%BE%D0%B4%D0%BA%D0%BB%D1%8E%D1%87%D0%B8%D1%82%D1%8C-%D0%B7%D0%B0%D0%B2%D0%B8%D1%81%D0%B8%D0%BC%D0%BE%D1%81%D1%82%D0%B8-%D0%B2-web-project)
 - [Перезагрузка проекта после добавления зависимости в pom.xml](https://stackoverflow.com/questions/65277972/intellij-idea-often-doesnt-resolve-maven-dependency)
+
+
