@@ -68,6 +68,9 @@ net.proselyte.video:maven-video:1.1
 - `install` - устанавливает пакет (jar) в локальный репозиторий, который может быть использован как зависимость в других локальных проектах.
 - `deploy` - копирует финальный пакет (архив) в удалённый репозиторий для, того, чтобы сделать его доступным другим разработчикам и проектам.
 
+[Выходная папка сохранения архива](http://maven.apache.org/plugins/maven-jar-plugin/jar-mojo.html#outputDirectory)
+[Все короткие ссылки (${project.build.directory})](https://cwiki.apache.org/confluence/display/MAVEN/Maven+Properties+Guide)
+
 
 Этапы (фазы) жизненного цикла Clean:
 - `pre-clean` - выполнять процессы, необходимые до фактической очистки проекта.
@@ -108,21 +111,19 @@ net.proselyte.video:maven-video:1.1
     </dependencies>
 ```
 
+Область зависимости (Dependency Scope)
+---
+- [Dependency Scope (maven.apache.org)](https://maven.apache.org/guides/introduction/introduction-to-dependency-mechanism.html#Dependency_Scope)
+- [What is `scope` under `dependency` in pom.xml for? (stackoverflow.com)](https://stackoverflow.com/a/47121804)
 
 
-Элемент <scope> может принимать [6 значений](https://maven.apache.org/guides/introduction/introduction-to-dependency-mechanism.html#Dependency_Scope): компиляция (compile), предоставление (provided), время выполнения (runtime), проверка (test), система (system) и импорт (import).
-
-- `<scope>test</scope>` -  зависимость не требуется для нормального использования приложения и доступна только на этапах `компиляции` и `выполнения теста`. Обычно эта область используется для тестовых библиотек, таких как JUnit и Mockito.
-
-
-
-https://stackoverflow.com/a/47121804
+Элемент \<`scope`\> может принимать 6 значений: компиляция (compile), предоставление (provided), время выполнения (runtime), проверка (test), система (system) и импорт (import).
 
 - `compile`: область по умолчанию, путь к классам доступен как для `src/main`, так и для `src/test`. Будет работать в момент компиляции и будет включён в пакет. 
-- `test`: путь к классам доступен для src/test
+- `<scope>test</scope>` -  зависимость не требуется для нормального использования приложения и доступна только на этапах `компиляции` и `выполнения теста`. Обычно эта область используется для тестовых библиотек, таких как JUnit и Mockito. Для `src/test`.
 - `provided`: что это очень похоже `compile`, JDK или контейнер предоставят эту зависимость во время выполнения. Только для компиляции, но не для создания пакета.
 - `runtime`: не требуется для компиляции требуется только во время выполнения
-- `system`: предоставляется локально, указать путь к классам
+- `system` - похоже на `provided`, но библиотека подключается из вне. Не в одном репозитории, а на стороне.
 - `import`: может импортировать только другие POM в <dependencyManagement/>, доступный только в Maven 2.0.9 или новее. Смена родительского объекта не всегда практична, во многих проектах уже указан родительский проект для управления стандартами своей организации. dependencyManagement позволяет нам добавлять родительский проект, не создавая родительский, это похоже на множественное наследование.
 
 
