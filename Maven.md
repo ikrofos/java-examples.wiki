@@ -1,7 +1,7 @@
 - [Введение](https://www.youtube.com/watch?v=c2sBG5emv1o)
 
 - [На русском](https://proselyte.net/tutorials/maven/introduction/)
-https://github.com/ikrofos/java-examples/wiki/Maven/_edit#%D0%A3%D1%81%D1%82%D0%B0%D0%BD%D0%BE%D0%B2%D0%BA%D0%B0
+https://github.com/ikrofos/java-examples/wiki/Maven#%D0%A3%D1%81%D1%82%D0%B0%D0%BD%D0%BE%D0%B2%D0%BA%D0%B0
 
 Ниже указаны значения по умолчанию для исходного кода проекта и других модулей.
 
@@ -55,6 +55,8 @@ net.proselyte.video:maven-video:1.1
 - `test` - запуск Unit тестов
 - `package` - создание конечного продукта. По умолчанию `JAR` файл 
 
+pom
+---
 
 Этапы (фазы) жизненного цикла Clean:
 - `pre-clean` - 	выполнять процессы, необходимые до фактической очистки проекта.
