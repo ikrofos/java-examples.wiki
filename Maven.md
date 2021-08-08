@@ -86,6 +86,38 @@ net.proselyte.video:maven-video:1.1
 Когда выполняется сборка Maven, Maven автоматически загружает все jar-файлы зависимостей в локальный репозиторий.
 Обычно этот каталог называется .m2 .
 
+
+Зависимости 
+---
+```xml
+    <dependencies>
+        <!-- https://mvnrepository.com/artifact/org.junit.jupiter/junit-jupiter-engine -->
+        <dependency>
+            <groupId>org.junit.jupiter</groupId>
+            <artifactId>junit-jupiter-engine</artifactId>
+            <version>5.8.0-M1</version>
+            <scope>test</scope>
+        </dependency>
+    </dependencies>
+```
+
+
+
+Элемент <scope> может принимать [6 значений](https://maven.apache.org/guides/introduction/introduction-to-dependency-mechanism.html#Dependency_Scope): компиляция (compile), предоставление (provided), время выполнения (runtime), проверка (test), система (system) и импорт (import).
+
+- `<scope>test</scope>` -  зависимость не требуется для нормального использования приложения и доступна только на этапах `компиляции` и `выполнения теста`. Обычно эта область используется для тестовых библиотек, таких как JUnit и Mockito.
+
+
+
+https://stackoverflow.com/a/47121804
+
+- `compile`: область по умолчанию, путь к классам доступен как для `src/main`, так и для `src/test`
+- `test`: путь к классам доступен для src/test
+- `provided`: как `complie`, но предоставляется JDK или контейнером во время выполнения
+- `runtime`: не требуется для компиляции требуется только во время выполнения
+- `system`: предоставляется локально, указать путь к классам
+- `import`: может импортировать только другие POM в <dependencyManagement/>, доступный только в Maven 2.0.9 или новее. Смена родительского объекта не всегда практична, во многих проектах уже указан родительский проект для управления стандартами своей организации. dependencyManagement позволяет нам добавлять родительский проект, не создавая родительский, это похоже на множественное наследование.
+
 Решение проблем
 ---
 - [dependency not found.](https://ru.stackoverflow.com/questions/867006/maven-dependencies-%D0%BF%D0%BE%D0%B4%D0%BA%D0%BB%D1%8E%D1%87%D0%B8%D1%82%D1%8C-%D0%B7%D0%B0%D0%B2%D0%B8%D1%81%D0%B8%D0%BC%D0%BE%D1%81%D1%82%D0%B8-%D0%B2-web-project)
